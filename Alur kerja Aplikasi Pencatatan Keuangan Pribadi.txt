@@ -1,0 +1,126 @@
+📊 FinSet – Financial Tracker Application
+Deskripsi Singkat
+
+FinSet adalah aplikasi web sederhana untuk membantu pengguna mencatat dan memantau keuangan pribadi. Aplikasi ini memungkinkan setiap pengguna memiliki data keuangannya sendiri (multi-user), mulai dari mencatat pemasukan dan pengeluaran hingga melihat ringkasan keuangan secara real-time di dashboard.
+
+Aplikasi ini dibangun menggunakan Laravel, MySQL, dan Tailwind CSS, dengan tampilan yang modern dan mudah digunakan.
+
+🎯 Fitur Utama
+
+Autentikasi User
+
+Login & Register
+
+Setiap user hanya bisa melihat dan mengelola datanya sendiri
+
+Dashboard
+
+Ringkasan saldo, total income, dan total expense
+
+Grafik keuangan (Chart.js)
+
+Update otomatis berdasarkan data transaksi
+
+Manajemen Transaksi (CRUD)
+
+Tambah transaksi (income / expense)
+
+Edit transaksi
+
+Hapus transaksi
+
+Data tersimpan ke database MySQL
+
+Multi User
+
+Data transaksi terhubung dengan user_id
+
+Aman untuk banyak pengguna
+
+UI Modern
+
+Sidebar aktif
+
+Layout rapi dan responsif
+
+Tampilan konsisten di semua halaman
+
+🔄 Alur Kerja Aplikasi
+
+User membuka aplikasi
+
+Akan diarahkan ke halaman landing (Login / Register)
+
+Register / Login
+
+User membuat akun atau masuk menggunakan akun yang sudah ada
+
+Masuk ke Dashboard
+
+Sistem mengambil data transaksi berdasarkan user yang sedang login
+
+Menampilkan ringkasan saldo, income, dan expense
+
+Grafik diperbarui otomatis
+
+Kelola Transaksi
+
+User dapat menambahkan transaksi baru
+
+Nominal uang ditampilkan dengan format rupiah
+
+User bisa mengedit atau menghapus transaksi kapan saja
+
+Data Tersimpan Aman
+
+Semua data disimpan di database
+
+Setiap transaksi terhubung ke user yang login
+
+🗄️ Struktur Data Utama (Transactions)
+
+id
+
+user_id
+
+name
+
+amount
+
+category
+
+method
+
+type (income / expense)
+
+date
+
+created_at
+
+updated_at
+
+🛠️ Teknologi yang Digunakan
+
+Backend: Laravel
+
+Frontend: Blade + Tailwind CSS
+
+Database: MySQL
+
+Chart: Chart.js
+
+Auth: Laravel Breeze
+
+📌 Catatan
+
+Aplikasi ini dibuat sebagai project pembelajaran untuk memahami:
+
+Konsep CRUD
+
+Relasi data user
+
+Pengolahan data keuangan
+
+Integrasi frontend & backend
+
+Struktur kode dibuat agar mudah dikembangkan ke fitur lain seperti laporan bulanan, export data, atau kategori lanjutan.
